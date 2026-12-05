@@ -75,6 +75,8 @@ function o(t, { load: o = i, doc: s = document } = {}) {
 	s.addEventListener(`keydown`, (e) => {
 		n(e) && (e.preventDefault(), t.open ? c.focus() : y());
 	});
+	let b = new URLSearchParams(s.defaultView?.location.search ?? ``).get(`q`)?.trim();
+	b && (y(), c.value = b, v());
 }
 var s = document.querySelector(`[data-sk-search]`);
 s && o(s);

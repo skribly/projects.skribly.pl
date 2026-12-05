@@ -4072,7 +4072,7 @@ EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ========================================================================
 
-dompurify 3.4.17
+dompurify 3.5.1
 License: (MPL-2.0 OR Apache-2.0)
 Repository: https://github.com/cure53/DOMPurify
 
@@ -11991,7 +11991,7 @@ SOFTWARE.
 
 Skribly icon set (the glyphs drawn for Skribly)
 License: MIT
-Repository: https://github.com/skribly/ui
+Repository: https://ui.skribly.pl/icons/
 
 --- skribly-icons.txt
 The glyphs of the Skribly icon set that are drawn for Skribly and are not part of Lucide or Simple Icons (the sources
@@ -12029,12 +12029,15 @@ License: CC0-1.0
 Repository: https://github.com/simple-icons/simple-icons
 
 --- simple-icons.txt
-The marks os.macos and os.linux of the Skribly icon set (src/icons/svg/si-apple.svg and si-linux.svg) are copied
-unchanged from Simple Icons 16.36.0 (https://simpleicons.org, npm simple-icons@16.36.0, icons/apple.svg and
-icons/linux.svg), released under CC0 1.0 Universal; neither has a licence of its own in the Simple Icons data. The
+The marks os.macos, os.linux, brand.claude, brand.cursor and brand.gemini of the Skribly icon set
+(src/icons/svg/si-apple.svg, si-linux.svg, si-claude.svg, si-cursor.svg and si-googlegemini.svg) are copied
+unchanged from Simple Icons 16.36.0 (https://simpleicons.org, npm simple-icons@16.36.0, icons/apple.svg,
+icons/linux.svg, icons/claude.svg, icons/cursor.svg and icons/googlegemini.svg), released under CC0 1.0 Universal;
+none has a licence of its own in the Simple Icons data. The
 linux icon is Tux, first drawn by Larry Ewing with The GIMP. os.windows (sk-windows.svg, four panes) is drawn for
 Skribly. Apple, macOS, Windows and Linux are trademarks of their owners; the marks only show which system a
-build is for. The CC0 1.0 text follows.
+build is for. Claude, Cursor and Google Gemini are trademarks of Anthropic, Anysphere and Google; their marks only
+show which coding agents Skribly works with, and imply no endorsement or affiliation. The CC0 1.0 text follows.
 
 # CC0 1.0 Universal
 
