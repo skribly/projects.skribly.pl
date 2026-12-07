@@ -6,7 +6,7 @@ The projects our team builds and will build. Each one has its own page: what it 
 
 ## Skribly
 
-[Skribly](https://projects.skribly.pl/skribly/): Tools for people who write software with AI coding agents. Public: https://skribly.pl/. Polish: https://projects.skribly.pl/pl/skribly/
+[Skribly](https://projects.skribly.pl/skribly/): An open ecosystem of AI tools, integrations and apps. Public: https://skribly.pl/. Polish: https://projects.skribly.pl/pl/skribly/
 
 ### Its parts
 
@@ -16,7 +16,7 @@ The projects our team builds and will build. Each one has its own page: what it 
 - [Skribly Newsletter](https://projects.skribly.pl/skribly/newsletter/): A free weekly newsletter: AI news worth reading and what is new in Skribly. Public: https://newsletter.skribly.pl/. Polish: https://projects.skribly.pl/pl/skribly/newsletter/
 - [Skribly Agent](https://projects.skribly.pl/skribly/agent/): A desktop app for working with AI coding agents side by side. Public: https://agent.skribly.pl/. Polish: https://projects.skribly.pl/pl/skribly/agent/
 - [Skribly Tracker](https://projects.skribly.pl/skribly/tracker/): An issue tracker made to work with coding agents. In progress. Polish: https://projects.skribly.pl/pl/skribly/tracker/
-- [agent-skills](https://projects.skribly.pl/skribly/agent-skills/): Portable skills for AI coding agents, with one installer. In progress. Polish: https://projects.skribly.pl/pl/skribly/agent-skills/
+- [agent-skills](https://projects.skribly.pl/skribly/agent-skills/): Portable skills for AI coding agents, with one installer. Public: https://github.com/. Polish: https://projects.skribly.pl/pl/skribly/agent-skills/
 - [Skribly Core](https://projects.skribly.pl/skribly/core/): The shared contracts, API access and presets of the Skribly apps. In progress. Polish: https://projects.skribly.pl/pl/skribly/core/
 - [Skribly ID](https://projects.skribly.pl/skribly/id/): One sign-in for every Skribly app. In progress. Polish: https://projects.skribly.pl/pl/skribly/id/
 - [Skribly API](https://projects.skribly.pl/skribly/api/): One address for the REST APIs of the Skribly apps. In progress. Polish: https://projects.skribly.pl/pl/skribly/api/
