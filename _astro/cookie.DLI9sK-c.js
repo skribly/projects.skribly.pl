@@ -95,15 +95,130 @@ var e = {
 	recommend: `Skribly Recommend`,
 	bot: `Skribly Bot`,
 	projects: `Skribly Projects`
-}, n = `skribly.pl`;
-t.skribly, { ...e.skribly }, t.agent, { ...e.agent }, t.tracker, { ...e.tracker }, t.skills, { ...e.skills }, t.docs, { ...e.docs }, t.ui, { ...e.ui }, t.newsletter, { ...e.newsletter };
-var r = (e) => ({
+}, n = `skribly.pl`, r = `https://skribly.pl`, i = [
+	{
+		id: `skribly`,
+		name: t.skribly,
+		short: `Skribly`,
+		tag: {
+			en: `An open AI ecosystem, private and non-commercial`,
+			pl: `Otwarty ekosystem AI, prywatny i niekomercyjny`
+		},
+		url: {
+			en: `https://skribly.pl/`,
+			pl: `https://skribly.pl/pl/`
+		},
+		...e.skribly
+	},
+	{
+		id: `agent`,
+		name: t.agent,
+		short: `Agent`,
+		tag: {
+			en: `Where agents work`,
+			pl: `Tu pracują agenci`
+		},
+		url: {
+			en: `https://agent.skribly.pl/`,
+			pl: `https://agent.skribly.pl/`
+		},
+		...e.agent
+	},
+	{
+		id: `tracker`,
+		name: t.tracker,
+		short: `Tracker`,
+		tag: {
+			en: `Where tasks begin`,
+			pl: `Tu powstają zadania`
+		},
+		url: {
+			en: `https://skribly.pl/apps/skribly-tracker/`,
+			pl: `https://skribly.pl/pl/apps/skribly-tracker/`
+		},
+		...e.tracker
+	},
+	{
+		id: `skills`,
+		name: t.skills,
+		short: `agent-skills`,
+		tag: {
+			en: `Where the rules live`,
+			pl: `Tu mieszkają zasady`
+		},
+		url: {
+			en: `https://skribly.pl/apps/agent-skills/`,
+			pl: `https://skribly.pl/pl/apps/agent-skills/`
+		},
+		...e.skills
+	},
+	{
+		id: `docs`,
+		name: t.docs,
+		short: `Docs`,
+		tag: {
+			en: `Guides and reference`,
+			pl: `Poradniki i dokumentacja`
+		},
+		url: {
+			en: `https://docs.skribly.pl/`,
+			pl: `https://docs.skribly.pl/`
+		},
+		...e.docs
+	},
+	{
+		id: `ui`,
+		name: t.ui,
+		short: `UI`,
+		tag: {
+			en: `Tokens and components`,
+			pl: `Tokeny i komponenty`
+		},
+		url: {
+			en: `https://ui.skribly.pl/`,
+			pl: `https://ui.skribly.pl/`
+		},
+		...e.ui
+	}
+];
+t.newsletter, { ...e.newsletter };
+var a = (e) => ({
 	en: `https://${e}.${n}/`,
 	pl: `https://${e}.${n}/pl/`
 });
-t.status, r(`status`), t.trust, r(`trust`), t.tools, r(`tools`), t.projects, r(`projects`), r(`dc`), t.id, r(`id`), t.hub, r(`hub`), t.api, r(`api`), t.feedback, r(`feedback`), t.tracker, r(`tracker`), r(`time`);
-var i = 31536e3;
-function a(e, t) {
+t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.id, a(`id`), t.api, a(`api`), t.feedback, a(`feedback`), a(`time`);
+var o = (e, t) => {
+	let { name: n, short: r, tag: i, url: a } = s(e);
+	return {
+		id: e,
+		name: n,
+		short: r,
+		tag: i,
+		url: a,
+		mark: e,
+		...t
+	};
+};
+o(`skribly`, {}), o(`agent`, {
+	status: `released`,
+	version: `1.2.0`
+}), o(`skills`, {
+	status: `released`,
+	version: `0.4.0`
+}), `${r}`, `${r}`, o(`tracker`, {
+	status: `dev`,
+	tag: {
+		en: `Issues for people and agents, rebuilt on Node.js`,
+		pl: `Zgłoszenia dla ludzi i agentów, przebudowane na Node.js`
+	}
+}), t.hub, a(`hub`), o(`docs`, { status: `live` }), t.core, o(`ui`, { status: `live` });
+function s(e) {
+	let t = i.find((t) => t.id === e);
+	if (!t) throw Error(`Unknown Skribly product: ${e}`);
+	return t;
+}
+var c = 31536e3;
+function l(e, t) {
 	for (let n of e.split(`;`)) {
 		let [e, ...r] = n.trim().split(`=`);
 		if (e === t) try {
@@ -114,44 +229,44 @@ function a(e, t) {
 	}
 	return null;
 }
-function o(e) {
+function u(e) {
 	let t = e.toLowerCase();
 	if (t === `skribly.pl` || t.endsWith(`.skribly.pl`)) return `.${n}`;
 }
-function s(e, t, { domain: n, secure: r, maxAge: a = i } = {}) {
+function d(e, t, { domain: n, secure: r, maxAge: i = c } = {}) {
 	return [
 		`${e}=${encodeURIComponent(t)}`,
 		`Path=/`,
-		`Max-Age=${a}`,
+		`Max-Age=${i}`,
 		`SameSite=Lax`,
 		n ? `Domain=${n}` : ``,
 		r ? `Secure` : ``
 	].filter(Boolean).join(`; `);
 }
-function c(e, t, n) {
+function f(e, t, n) {
 	let r = e.defaultView?.location;
-	e.cookie = s(t, n, {
-		domain: o(r?.hostname ?? ``),
+	e.cookie = d(t, n, {
+		domain: u(r?.hostname ?? ``),
 		secure: r?.protocol === `https:`
 	});
 }
-function l(e = globalThis.window) {
+function p(e = globalThis.window) {
 	try {
 		return e?.localStorage ?? null;
 	} catch {
 		return null;
 	}
 }
-function u(e, t) {
+function m(e, t) {
 	try {
 		return e?.getItem(t) ?? null;
 	} catch {
 		return null;
 	}
 }
-function d(e, t, n) {
+function h(e, t, n) {
 	try {
 		e?.setItem(t, n);
 	} catch {}
 }
-export { d as a, c as i, a as n, u as r, l as t };
+export { h as a, f as i, l as n, m as r, p as t };
