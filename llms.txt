@@ -25,22 +25,22 @@ The projects our team builds and will build. Each one has its own page: what it 
 - [Skribly Status](https://projects.skribly.pl/skribly/status/): Whether each public Skribly site is up. Live: https://status.skribly.pl/. Polish: https://projects.skribly.pl/pl/skribly/status/
 - [Skribly Trust Centre](https://projects.skribly.pl/skribly/trust/): How Skribly handles security, privacy and accessibility. Live: https://trust.skribly.pl/. Polish: https://projects.skribly.pl/pl/skribly/trust/
 - [Skribly Tools](https://projects.skribly.pl/skribly/tools/): A list of the Skribly tools that are live. Live: https://tools.skribly.pl/. Polish: https://projects.skribly.pl/pl/skribly/tools/
-- [Skribly Feedback](https://projects.skribly.pl/skribly/feedback/): A public roadmap and voting on ideas, linked to Tracker issues. In development. Polish: https://projects.skribly.pl/pl/skribly/feedback/
+- [Skribly Feedback](https://projects.skribly.pl/skribly/feedback/): A public roadmap, voting on ideas, moderated comments and feeds linked to Tracker. In development. Polish: https://projects.skribly.pl/pl/skribly/feedback/
 - [Skribly Bot](https://projects.skribly.pl/skribly/discord-bot/): The bot of the Skribly Discord server. In development. Polish: https://projects.skribly.pl/pl/skribly/discord-bot/
-- [Skribly Extension](https://projects.skribly.pl/skribly/extension/): A browser extension that checks a page against WCAG and lists the issues. In development. Polish: https://projects.skribly.pl/pl/skribly/extension/
+- [Skribly Extension](https://projects.skribly.pl/skribly/extension/): A browser extension that runs local WCAG 2.2 checks, highlights issues and exports reports. In development. Polish: https://projects.skribly.pl/pl/skribly/extension/
 - [App template](https://projects.skribly.pl/skribly/template-app/): The starting point of every Skribly app. In development. Polish: https://projects.skribly.pl/pl/skribly/template-app/
 - [Site template](https://projects.skribly.pl/skribly/template-site/): The starting point of every Skribly site. In development. Polish: https://projects.skribly.pl/pl/skribly/template-site/
 
 ## Lex
 
-[Lex](https://projects.skribly.pl/lex/): An assistant for questions about Polish labour law that cites the provisions behind each answer. In development. Polish: https://projects.skribly.pl/pl/lex/
+[Lex](https://projects.skribly.pl/lex/): An assistant for questions about Polish labour law that cites the provisions behind each answer. Live: https://lex.skribly.pl/. Polish: https://projects.skribly.pl/pl/lex/
 
 ### Its parts
 
 
 ## RecruitScout
 
-[RecruitScout](https://projects.skribly.pl/recruitscout/): A job hunting helper: job ads ranked for you, CVs without invented facts, applications sent only after you confirm. In development. Polish: https://projects.skribly.pl/pl/recruitscout/
+[RecruitScout](https://projects.skribly.pl/recruitscout/): A job hunting helper: job ads ranked for you, CVs without invented facts, applications sent only after you confirm. Live: https://recruitscout.skribly.pl/. Polish: https://projects.skribly.pl/pl/recruitscout/
 
 ### Its parts
 
