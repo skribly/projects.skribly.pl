@@ -239,6 +239,53 @@ var l = (t) => {
 		}), [38.5, 47.5].forEach((n, r) => {
 			t.strokeStyle = l.accent, t.lineWidth = 2.5, t.globalAlpha = d, _(() => t.arc(m + (n - 13) * p, h + 38 * p, 3 * p, 0, e), e * 3 * p, g(4.6 + r * .4, 1.2));
 		}), c.force > .02 && (t.strokeStyle = l.accent, t.lineWidth = 1, t.globalAlpha = .6 * c.force, t.setLineDash([6, 6]), t.beginPath(), t.moveTo(c.x, 0), t.lineTo(c.x, a), t.moveTo(0, c.y), t.lineTo(n, c.y), t.stroke(), t.setLineDash([]));
+	},
+	routes: () => ({ ctx: t, w: n, h: o, t: s, intro: c, pointer: l, colours: u }) => {
+		let d = r(n / 24, 44, 74), f = Math.ceil(n / d) + 1, p = Math.ceil(o / d) + 1;
+		t.fillStyle = u.line;
+		for (let n = 0; n < p; n += 1) for (let r = 0; r < f; r += 1) {
+			let i = r * d, a = n * d, o = Math.exp(-((i - l.x) ** 2 + (a - l.y) ** 2) / (d * 2.6) ** 2) * l.force;
+			t.globalAlpha = (.3 + o * .6) * c, t.beginPath(), t.arc(i, a, 1.8 + o * 3, 0, e), t.fill();
+		}
+		t.lineJoin = `round`, t.lineCap = `round`;
+		for (let n = 0; n < 11; n += 1) {
+			let o = 7 + a(n, 2) * 5, l = (s + a(n, 5) * o) / o, m = Math.floor(l) * 13 + n, h = l - Math.floor(l), g = Math.floor((.36 + a(m, 1) * .5) * f), _ = Math.floor(a(m, 4) * p), v = [{
+				x: g * d,
+				y: _ * d
+			}], y = 0;
+			for (let e = 0; e < 5; e += 1) {
+				let t = 1 + Math.floor(a(m, e + 7) * 3), n = a(m, e + 17), r = e % 2 == 0 || n > .6 ? t : 0, i = e % 2 == 1 ? n > .5 || _ < 2 ? t : -t : 0;
+				g += r, _ += i, y += Math.hypot(r, i) * d, v.push({
+					x: g * d,
+					y: _ * d
+				});
+			}
+			let b = i(r(h * 2.2, 0, 1)), x = r((1 - h) * 5, 0, 1) * c;
+			t.strokeStyle = u.line, t.globalAlpha = .55 * x, t.lineWidth = 3, t.setLineDash([y * b, y]), t.beginPath(), v.forEach((e) => t.lineTo(e.x, e.y)), t.stroke();
+			let S = r((h - .35) * 2.6, 0, 1);
+			S > 0 && S < 1 && (t.strokeStyle = u.accent, t.globalAlpha = x, t.lineWidth = 4.5, t.setLineDash([d * .9, y]), t.lineDashOffset = -S * y, t.beginPath(), v.forEach((e) => t.lineTo(e.x, e.y)), t.stroke(), t.lineDashOffset = 0), t.setLineDash([]);
+			let C = v[0], w = v[v.length - 1];
+			if (t.globalAlpha = x, t.fillStyle = u.line, t.beginPath(), t.arc(C.x, C.y, 5, 0, e), t.fill(), b > .98) {
+				let n = i(r((h - .72) * 6, 0, 1));
+				t.strokeStyle = u.accent, t.lineWidth = 3, t.beginPath(), t.arc(w.x, w.y, 6 + n * 5, 0, e), t.stroke(), t.fillStyle = u.accent, t.globalAlpha = x * n, t.beginPath(), t.arc(w.x, w.y, 5, 0, e), t.fill();
+			}
+		}
+	},
+	lines: () => ({ ctx: e, w: t, h: n, t: i, intro: o, pointer: s, colours: c }) => {
+		let l = r(n / 17, 24, 36), u = Math.ceil(n / l) + 2, d = i * 9 / l, f = Math.floor(d), p = u - 3;
+		e.lineCap = `round`;
+		for (let n = 0; n < u; n += 1) {
+			let r = f + n, u = n * l - (d - f) * l + l / 2, m = a(Math.floor(r / 6), 3);
+			if (r % 6 == 5) continue;
+			let h = r % 6 == 0 && m > .35, g = t * (r % 6 == 4 ? .62 + a(r, 8) * .2 : .92 + a(r, 8) * .06), _ = n < p ? 1 : n === p ? d - f : 0;
+			if (_ === 0) continue;
+			let v = t * (t > 900 ? .49 : .04), y = Math.exp(-(((u - s.y) / (l * 1.6)) ** 2)) * s.force, b = v, x = 0, S = v + (g - v) * _;
+			for (e.lineWidth = h ? l * .34 : l * .2; b < S;) {
+				let t = l * (.7 + a(r, x) * 2.6), n = Math.min(b + t, S), i = a(x, r) > .93;
+				e.strokeStyle = i || h ? c.accent : c.line, e.globalAlpha = ((i || h ? .8 : .4) + y * .4) * o, e.beginPath(), e.moveTo(b, u), e.lineTo(n, u), e.stroke(), b += t + l * .55, x += 1;
+			}
+			n === p && (e.globalAlpha = (Math.sin(i * 6) > 0 ? 1 : .25) * o, e.strokeStyle = c.accent, e.lineWidth = 3, e.beginPath(), e.moveTo(S + l * .4, u - l * .42), e.lineTo(S + l * .4, u + l * .42), e.stroke());
+		}
 	}
 };
 function m(e) {
