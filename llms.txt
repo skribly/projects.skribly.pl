@@ -47,21 +47,21 @@ The projects our team builds and will build. Each one has its own page: what it 
 
 ## Venue
 
-[Venue](https://projects.skribly.pl/venue/): The back office of a wedding and event hall, with a portal for the couple. In development. Polish: https://projects.skribly.pl/pl/venue/
+[Venue](https://projects.skribly.pl/venue/): The back office of a wedding and event hall, with a portal for the couple. In development, with a sample: https://venue.skribly.pl/. Polish: https://projects.skribly.pl/pl/venue/
 
 ### Its parts
 
 
 ## SOM
 
-[SOM](https://projects.skribly.pl/som/): The child-protection standards of a school, club or kindergarten, kept as a working system. In development. Polish: https://projects.skribly.pl/pl/som/
+[SOM](https://projects.skribly.pl/som/): The child-protection standards of a school, club or kindergarten, kept as a working system. In development, with a sample: https://som.skribly.pl/. Polish: https://projects.skribly.pl/pl/som/
 
 ### Its parts
 
 
 ## Archive
 
-[Archive](https://projects.skribly.pl/archive/): Handwritten registers turned into data, with local models and a person who verifies every entry. In development. Polish: https://projects.skribly.pl/pl/archive/
+[Archive](https://projects.skribly.pl/archive/): Handwritten registers turned into data, with local models and a person who verifies every entry. In development, with a sample: https://archive.skribly.pl/. Polish: https://projects.skribly.pl/pl/archive/
 
 ### Its parts
 
