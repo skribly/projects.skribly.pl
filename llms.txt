@@ -61,7 +61,7 @@ The projects our team builds and will build. Each one has its own page: what it 
 
 ## Archive
 
-[Archive](https://projects.skribly.pl/archive/): Handwritten registers turned into data, with local models and a person who verifies every entry. In development, with a sample: https://archive.skribly.pl/. Polish: https://projects.skribly.pl/pl/archive/
+[Archive](https://projects.skribly.pl/archive/): Handwritten registers turned into data, line by line beside the scan, with a person who verifies every entry. In development, with a sample: https://archive.skribly.pl/. Polish: https://projects.skribly.pl/pl/archive/
 
 ### Its parts
 
